@@ -43,6 +43,11 @@
 		303AAF712F92C003003AE63D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AAF462F92C003003AE63D /* ContentView.swift */; };
 		303AAF722F92C003003AE63D /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AAF4C2F92C003003AE63D /* SceneDelegate.swift */; };
 		303AAF732F92C003003AE63D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AAF4D2F92C003003AE63D /* ViewController.swift */; };
+		30D282CF2F9FC168008D5BDC /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282CC2F9FC168008D5BDC /* SaveService.swift */; };
+		30D282D02F9FC168008D5BDC /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282CD2F9FC168008D5BDC /* StartMainView.swift */; };
+		30D282D12F9FC168008D5BDC /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282CA2F9FC168008D5BDC /* PersistenceManager.swift */; };
+		30D282D22F9FC168008D5BDC /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282CB2F9FC168008D5BDC /* PrivacyWebView.swift */; };
+		30D282D32F9FC168008D5BDC /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282C92F9FC168008D5BDC /* AppRouter.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -85,6 +90,11 @@
 		303AAF4A2F92C003003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		303AAF4C2F92C003003AE63D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		303AAF4D2F92C003003AE63D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		30D282C92F9FC168008D5BDC /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		30D282CA2F9FC168008D5BDC /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		30D282CB2F9FC168008D5BDC /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		30D282CC2F9FC168008D5BDC /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		30D282CD2F9FC168008D5BDC /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		CDFB26A7952FE3CCC2764E6C /* Pods-129SessionLog.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-129SessionLog.release.xcconfig"; path = "Target Support Files/Pods-129SessionLog/Pods-129SessionLog.release.xcconfig"; sourceTree = "<group>"; };
 		E5DBD00A849DF156804071D4 /* Pods_129SessionLog.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_129SessionLog.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -302,8 +312,21 @@
 				303AAF4B2F92C003003AE63D /* Main.storyboard */,
 				303AAF4C2F92C003003AE63D /* SceneDelegate.swift */,
 				303AAF4D2F92C003003AE63D /* ViewController.swift */,
+				30D282CE2F9FC168008D5BDC /* Router */,
 			);
 			path = 129SessionLog;
+			sourceTree = "<group>";
+		};
+		30D282CE2F9FC168008D5BDC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				30D282C92F9FC168008D5BDC /* AppRouter.swift */,
+				30D282CA2F9FC168008D5BDC /* PersistenceManager.swift */,
+				30D282CB2F9FC168008D5BDC /* PrivacyWebView.swift */,
+				30D282CC2F9FC168008D5BDC /* SaveService.swift */,
+				30D282CD2F9FC168008D5BDC /* StartMainView.swift */,
+			);
+			path = Router;
 			sourceTree = "<group>";
 		};
 		85DADD23E81737049835A14E /* Pods */ = {
@@ -445,6 +468,11 @@
 				303AAF712F92C003003AE63D /* ContentView.swift in Sources */,
 				303AAF722F92C003003AE63D /* SceneDelegate.swift in Sources */,
 				303AAF732F92C003003AE63D /* ViewController.swift in Sources */,
+				30D282CF2F9FC168008D5BDC /* SaveService.swift in Sources */,
+				30D282D02F9FC168008D5BDC /* StartMainView.swift in Sources */,
+				30D282D12F9FC168008D5BDC /* PersistenceManager.swift in Sources */,
+				30D282D22F9FC168008D5BDC /* PrivacyWebView.swift in Sources */,
+				30D282D32F9FC168008D5BDC /* AppRouter.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -491,7 +519,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tim.s8ss90nl2g;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -529,7 +557,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tim.s8ss90nl2g;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
